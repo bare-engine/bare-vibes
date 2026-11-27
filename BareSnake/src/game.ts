@@ -81,7 +81,7 @@ export class Game extends Scene
             .SetPosition(position.x, position.y);
 
         const popScale = startScale * 1.4;
-        await this.tween.To(apple, .12, { scaleX: popScale, scaleY: popScale, ease: Easing.Back.Out }).promise;
+        await this.tween.To(apple, .12, { scaleX: popScale, scaleY: popScale, ease: Easing.Back.Out });
 
         // LERP TOWARD THE HEAD EVERY FRAME, IT KEEPS MOVING WHILE THE APPLE FLIES IN
         const fly = { t: 0 };
@@ -96,7 +96,7 @@ export class Game extends Scene
                 );
                 apple.SetScale(popScale * (1 - fly.t));
             },
-        }).promise;
+        });
 
         apple.Remove();
     }

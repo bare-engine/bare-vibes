@@ -212,7 +212,7 @@ export class PlayerComponent extends Component<ArcadeObject>
                 this.airJumpsLeft--;
                 this.Jump(this.jumpSpeed * 0.92);
                 this.go.innerRotation = 0;
-                TweenTo(this.go, 0.3, { innerRotation: 360 * this.facing }).promise.then(() => this.go.innerRotation = 0);
+                TweenTo(this.go, 0.3, { innerRotation: 360 * this.facing }).then(() => this.go.innerRotation = 0);
             }
         }
 

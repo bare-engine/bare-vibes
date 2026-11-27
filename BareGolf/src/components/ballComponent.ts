@@ -132,7 +132,7 @@ export class BallComponent extends Component<ArcadeObject>
         this.go.collide = false;
 
         TweenTo(this.go, 0.3, { x: holeX, y: holeY, scaleX: 0.6, scaleY: 0.6, alpha: 0.4 })
-            .promise.then(() => bare.events.emit('ballSunk'));
+            .then(() => bare.events.emit('ballSunk'));
     }
 
     override OnPostRender()

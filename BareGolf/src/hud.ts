@@ -100,7 +100,7 @@ export class Hud extends Scene
         this.flashText.alpha = 1;
         this.Layout();
         TweenTo(this.flashText, 0.6, { alpha: 0, delay: 1 })
-            .promise.then(() => this.flashText.visible = false);
+            .then(() => this.flashText.visible = false);
     }
 
     // 3 stars at or under par, 2 up to two over, 1 for finishing

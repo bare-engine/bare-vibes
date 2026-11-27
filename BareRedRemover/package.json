@@ -21,7 +21,10 @@
         "bare-engine": "^1.0.0"
     },
     "bareEngine": {
-        "gameId": "4d0e52d0-bc44-45fd-8e45-e846e5d1a3b3"
+        "gameId": "4d0e52d0-bc44-45fd-8e45-e846e5d1a3b3",
+        "images": {
+            "webpQuality": 90
+        }
     },
     "allowScripts": {
         "esbuild": true,

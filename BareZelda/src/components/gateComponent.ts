@@ -56,6 +56,6 @@ export class GateComponent extends Component<ArcadeObject>
         Sfx('door', 0.5);
         this.go.collide = false;
         Burst(World.instance, 'puff', Center(this.go));
-        TweenTo(this.go, 0.4, { innerScaleY: 0.05, alpha: 0.3 }).promise.then(() => this.go.Remove());
+        TweenTo(this.go, 0.4, { innerScaleY: 0.05, alpha: 0.3 }).then(() => this.go.Remove());
     }
 }

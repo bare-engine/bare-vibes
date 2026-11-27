@@ -55,7 +55,7 @@ export class PickupComponent extends Component<ArcadeObject>
     {
         this.go.collide = false;
         this.go.GetComponent(ParticleComponent)?.Fire();
-        await TweenTo(this.go, 0.8, { innerY: -30, alpha: 0, scale: 2 }).promise;
+        await TweenTo(this.go, 0.8, { innerY: -30, alpha: 0, scale: 2 });
         this.go.Remove();
     }
 }

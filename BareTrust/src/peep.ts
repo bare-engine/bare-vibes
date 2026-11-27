@@ -209,8 +209,8 @@ export class Peep extends GameObject
         await this.TweenTo(coin, .15, { y: -20, ease: Easing.Circular.In });
     }
 
-    private TweenTo(object: GameObject, seconds: number, props: any): Promise<unknown>
+    private TweenTo(object: GameObject, seconds: number, props: any): PromiseLike<void>
     {
-        return this.scene.tween.To(object, seconds, props).promise;
+        return this.scene.tween.To(object, seconds, props);
     }
 }

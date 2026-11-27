@@ -158,7 +158,7 @@ export class HUD extends Scene
 
     async Fade(alpha: number, seconds: number)
     {
-        await TweenTo(this, seconds, { fadeAlpha: alpha, ease: (k: number) => k }).promise;
+        await TweenTo(this, seconds, { fadeAlpha: alpha, ease: (k: number) => k });
     }
 
     ShowBanner(text: string)
